@@ -63,38 +63,44 @@ export default function App() {
   const winnerName = winner ? providers[winner].name : null
 
   return (
-    <div className="page">
-      <header className="masthead">
-        <p className="kicker">Абстрактный эквайринг</p>
-        <h1>Витрина тарифов</h1>
-        <p className="lede">
-          Четыре провайдера, три сегмента, один расчёт. Процент сам по себе
-          ничего не значит: минималка съедает мелкий чек, аренда терминала
-          съедает маленький оборот. Цифры учебные, брендов нет.
+    <div className="stage">
+      <div className="page">
+        <p className="bank-crest" aria-hidden="true">
+          <span>Frontier · National · Clearing</span>
+          <span className="stars">★ Est. 1874 ★</span>
         </p>
-      </header>
+        <header className="masthead">
+          <p className="kicker">Абстрактный эквайринг</p>
+          <h1>Витрина тарифов</h1>
+          <p className="lede">
+            Четыре провайдера, три сегмента, один расчёт. Процент сам по себе
+            ничего не значит: минималка съедает мелкий чек, аренда терминала
+            съедает маленький оборот. Цифры учебные, брендов нет.
+          </p>
+        </header>
 
-      <SegmentTabs value={segmentId} onChange={setSegmentId} />
+        <SegmentTabs value={segmentId} onChange={setSegmentId} />
 
-      <p className="segment-line">{segment.summary}</p>
+        <p className="segment-line">{segment.summary}</p>
 
-      <Calculator
-        avgCheck={avgCheck}
-        volume={volume}
-        error={error}
-        onAvgCheck={setAvgCheck}
-        onVolume={setVolume}
-      />
+        <Calculator
+          avgCheck={avgCheck}
+          volume={volume}
+          error={error}
+          onAvgCheck={setAvgCheck}
+          onVolume={setVolume}
+        />
 
-      <ComparisonTable segment={segment} quotes={quotes} winner={winner} />
+        <ComparisonTable segment={segment} quotes={quotes} winner={winner} />
 
-      <VerdictCards active={segmentId} winnerName={winnerName} />
+        <VerdictCards active={segmentId} winnerName={winnerName} />
 
-      <footer className="colophon">
-        Учебный проект. Сравнение честное: «наш» тариф не подкручен в
-        интерфейсе. Если на вашем обороте дешевле другой провайдер — таблица
-        это показывает.
-      </footer>
+        <footer className="colophon">
+          Учебный проект. Сравнение честное: «наш» тариф не подкручен в
+          интерфейсе. Если на вашем обороте дешевле другой провайдер — таблица
+          это показывает.
+        </footer>
+      </div>
     </div>
   )
 }

@@ -1,0 +1,6 @@
+{
+  "a": { "id": "a", "name": "Провайдер A", "isOurs": true },
+  "b": { "id": "b", "name": "Провайдер B", "isOurs": false },
+  "c": { "id": "c", "name": "Провайдер C", "isOurs": false },
+  "d": { "id": "d", "name": "Провайдер D", "isOurs": false }
+}

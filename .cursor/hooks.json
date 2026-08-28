@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "comment": "Cursor читает этот файл в корне acquiring-vitrine.",
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "workflow/cursor-hooks/session-start.sh"
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": "workflow/cursor-hooks/gate-git-publish.sh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "comment": "Канон для сдачи. Скопировать в .cursor/hooks.json корня репозитория и корня раздатки (см. README в этой папке).",
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "workflow/cursor-hooks/session-start.sh"
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": "workflow/cursor-hooks/gate-git-publish.sh"
+      }
+    ]
+  }
+}
